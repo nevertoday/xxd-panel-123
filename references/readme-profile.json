@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 123｜Red–Blue Angular Pencil: reduces a photo to its key subject and redraws it as an expressive coloured-pencil illustration in only red and blue, with angular, sharply turning lines, hatching, overlapping strokes, scribbled loops and unsteady outlines instead of shaded volume; red carries the weight and small colour blocks, blue draws outlines, shadow and structure, on visible paper grain with a small subject in very large whitespace and a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-123 or asks for red and blue duotone coloured pencil, angular expressive line drawing from a photo.",
+  "skill_description": "XXD Panel 123｜Red-Blue Lines · Pencil Cross-Hatching · Poem on Rag Paper: reduces a photo to its key subject and redraws it as an expressive coloured-pencil illustration in only red and blue, with angular, sharply turning lines, hatching, overlapping strokes, scribbled loops and unsteady outlines instead of shaded volume; red carries the weight and small colour blocks, blue draws outlines, shadow and structure, on visible paper grain with a small subject in very large whitespace and a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-123 or asks for red and blue duotone coloured pencil, angular expressive line drawing from a photo. Formerly Red–Blue Angular Pencil.",
   "short_description": "红蓝飞线·彩铅交叉排线·棉纸诗笺：用红蓝两色彩铅和带棱角的表现性线条，把照片画成留白很大的小插画",
   "zh-CN": {
     "name": "红蓝飞线·彩铅交叉排线·棉纸诗笺",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Red–Blue Angular Pencil",
+    "name": "Red-Blue Lines · Pencil Cross-Hatching · Poem on Rag Paper",
+    "old_name": "Red–Blue Angular Pencil",
+    "open": "Coloured pencils rasp across textured paper, and two pencils, one red and one blue, carry the whole image. Dense hatching and slanted strokes cut across the page; a few short English phrases sit in the open space.",
+    "points": [
+      {
+        "title": "A sticker turns into a handwritten note",
+        "text": "In the car image with the iced latte, the pale-blue sticker on the cup loses its coloured background in the drawing, and “Iced Latte” is handwritten in blue inside the label. Turning the drink name into handwriting makes it feel like someone jotted a quick note right on the picture.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "An old ochre suitcase goes vermilion",
+        "text": "In the suitcase on the station platform image, the worn ochre case is painted vermilion, with deep-blue shadow planes. The hatching is dense on the lower-right of the case; the broad area of paper at upper left holds just a few lines of text. Leaving one side busy and the other open keeps all those rough strokes from feeling cramped.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "“Angular expressive figure line” sets the linework's character. Lines turn sharply, and the pencil marks show revisions. Use red for the colour patches, then blue for the contours and shadow planes.",
+    "trick_prompt": "Red-and-blue coloured-pencil drawing on rough-textured cotton paper, with angular lines and visible corrections; use red for colour patches and blue for contours and shadow planes, with generous whitespace and a little handwritten text.",
+    "when": "Photos with a cluttered background and a small object in the foreground: an iced latte in a car, an old suitcase, or a portrait of someone holding a cup in front of their face.",
     "tagline": "Redraws your photo's subject in red and blue coloured pencil with angular, tense lines and lots of empty space.",
     "look": "The subject is reduced to a coloured-pencil drawing in just red and blue: lines with clear corners and direction, mixed with hatching, overlapping strokes, rubbing and small scribbled loops, with outlines left a little unsteady and no full shaded volume. Red carries the main weight and a few colour blocks; blue handles outlines, shadows and structure. The subject is drawn small, off-centre or cropped, inside wide empty space, with paper grain and pencil friction clearly visible. Only a few words or a short phrase are added, in any language.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "赤青の角線色鉛筆",
-    "tagline": "赤と青の色鉛筆と角ばった線で、写真の主役を小さく張りのある手描きに描き直します。",
+    "name": "赤青の走る線・色鉛筆のクロスハッチング・綿紙の詩箋",
+    "old_name": "赤青の角線色鉛筆",
+    "open": "色鉛筆が粗い紙の上を、さらさらと滑ります。画面を支えるのは赤と青の2本。重ねたクロスハッチングや、斜めに走る線が紙に広がり、余白には英語の短い言葉を添えます。",
+    "points": [
+      {
+        "title": "シールが手書きのひとことに",
+        "text": "車内のアイスラテの絵では、カップの淡い青のラベルに地色を塗らず、枠の中に青いペンで「Iced Latte」と手書きしています。飲み物の名前が手書きになると、誰かが絵にさっと書き留めたように見えます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "古びた黄土色のトランクを朱色に",
+        "text": "駅のホームの古いトランクの絵では、暗い黄土色を朱色に変え、濃い青で影をつけています。トランクの右下の面にはハッチングを密に重ね、左上の紙面には数行の言葉だけ。片側を描き込み、片側を空けるから、トランクの表面に重ねた粗いハッチングも、詰まって見えません。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "プロンプトの「角張った表情豊かな線」が、線の性格を決めます。線の曲がりに角をつけ、描き直した跡も残します。赤で色面を置き、青で輪郭と暗い面を描きます。",
+    "trick_prompt": "粗い綿紙に赤と青の色鉛筆で描く。角張った線と描き直しの跡を残す。赤で色面を塗り、青で輪郭と暗い面を描く。大きな余白に手書きの短い言葉を少し添える。",
+    "when": "背景が雑然としていて、手前に小物がある写真に。車内のアイスラテ、古いトランク、カップで顔を隠す人の写真など。",
+    "tagline": "赤と青の2本の色鉛筆と角張った線で、写真の主役を小さく力強い手描きの絵に描き直します。",
     "look": "写真の主役を赤と青だけの色鉛筆画にまとめます。線ははっきり折れ曲がって向きがあり、ハッチング、重ね線、こすり、小さく絡まる曲線が混ざります。輪郭はあえて安定させず、陰影で立体を作り込むこともしません。赤が主な重みと部分的な色面を、青が輪郭、影、構造を受け持ちます。主役は小さく、中心をずらしたり一部を切ったりし、周りは大きな余白。紙の粒子と色鉛筆のこすれ跡がよく見えます。添える文字は単語か短い一言だけで、言語は自由です。",
     "traits": [
-      "赤青二色の色鉛筆",
-      "角ばった表現線",
-      "ハッチングとこすり",
-      "紙の摩擦感",
+      "赤と青の色鉛筆",
+      "角張った表現線",
+      "ハッチングとこすり塗り",
+      "紙にこすれる手触り",
       "小さな主役と大きな余白"
     ],
     "good": [
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "빨강·파랑 각진 색연필",
-    "tagline": "빨강과 파랑 색연필, 각진 선으로 사진의 주인공을 작고 긴장감 있는 손그림으로 다시 그립니다.",
+    "name": "빨강과 파랑 사선 · 색연필 크로스 해칭 · 코튼지 시화",
+    "old_name": "빨강·파랑 각진 색연필",
+    "open": "거친 종이 위를 색연필이 사각사각 지나가요. 빨강과 파랑 두 색이 화면을 이끌고, 빽빽한 해칭과 비스듬히 뻗는 선이 종이에 얹혀요. 빈자리에는 짧은 영어 문구를 적어요.",
+    "points": [
+      {
+        "title": "스티커가 손글씨 메모가 됐어요",
+        "text": "차 안 아이스 라테 그림에서는 컵의 연한 파란 스티커 바탕을 칠하지 않고, 테두리 안에 파란 펜으로 'Iced Latte'라고 적었어요. 음료 이름이 손글씨로 바뀌니 누군가 그림 위에 툭 메모한 것 같아요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "낡은 황갈색 여행 가방을 주홍색으로",
+        "text": "기차 승강장 그림에서는 어둡고 누렇게 낡은 여행 가방을 주홍색으로 칠하고 짙은 파란색으로 어두운 면을 잡았어요. 오른쪽 아래 가방 몸체에는 해칭을 촘촘히 넣고, 왼쪽 위 넓은 종이 면에는 글 몇 줄만 두었어요. 한쪽은 빼곡하고 한쪽은 비워 둬서, 거친 해칭으로 가득한 가방도 답답해 보이지 않아요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "프롬프트의 'Angular expressive figure line'이 선의 성격을 정해요. 꺾이는 곳은 각을 살리고, 선을 그으며 고친 흔적도 남겨요. 쓸 때는 빨강으로 색면을 깔고 파랑으로 윤곽과 어두운 면을 그려요.",
+    "trick_prompt": "거친 결의 코튼지에 그린 빨강 파랑 색연필 그림, 각이 살아 있고 고쳐 그린 흔적이 남은 선; 빨강으로 색면을 깔고 파랑으로 윤곽과 어두운 면을 표현, 넉넉한 여백에 손글씨 몇 글자.",
+    "when": "배경이 복잡하고 가까이에 작은 물건이 있는 사진에 써 보세요. 차 안 아이스 라테나 낡은 여행 가방, 컵으로 얼굴을 가린 사람 사진에도 잘 어울려요.",
+    "tagline": "사진 속 대상을 빨강과 파랑 색연필, 각진 선으로 다시 그려 작지만 팽팽한 느낌의 손그림으로 완성해요.",
     "look": "사진의 주인공을 빨강과 파랑 두 색만 쓴 색연필 그림으로 정리합니다. 선은 꺾이는 각과 방향이 분명하고, 해칭, 겹친 선, 문지른 자국, 작게 엉킨 곡선이 섞입니다. 윤곽은 일부러 흔들리게 두고 명암으로 입체를 다 만들지 않습니다. 빨강은 주된 무게와 부분 색면을, 파랑은 윤곽과 그림자, 구조를 맡습니다. 주인공은 작게, 중심에서 벗어나거나 일부가 잘리며 주변은 넓은 여백이고, 종이 결과 색연필 마찰 자국이 뚜렷이 보입니다. 글은 단어나 짧은 문장 몇 개뿐이며 언어는 자유입니다.",
     "traits": [
       "빨강·파랑 색연필",
-      "각진 표현 선",
-      "해칭과 문지름",
-      "종이 마찰감",
-      "작은 주인공, 넓은 여백"
+      "각진 선",
+      "해칭과 문지른 흔적",
+      "종이와 색연필의 마찰감",
+      "작은 대상과 넓은 여백"
     ],
     "good": [
       "자세가 뚜렷한 사람이나 동물: 춤추는 사람, 뒤돌아보는 개, 계단에 쪼그려 앉은 사람",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "قلم أحمر وأزرق بخطوط زاوية",
-    "tagline": "يعيد رسم العنصر الرئيسي في صورتك بقلمين ملوّنين أحمر وأزرق وخطوط حادة الزوايا مع فراغ واسع.",
+    "name": "خطوط حمراء وزرقاء · تهشير بأقلام ملوّنة · ورقة شعر قطنية",
+    "old_name": "قلم أحمر وأزرق بخطوط زاوية",
+    "open": "تمرّ أقلام التلوين الخشبية على ورق قطني خشن الملمس، تاركةً خطوطاً واضحة. يحمل الرسمَ قلمان، أحمر وأزرق؛ تهشير كثيف وخطوط مائلة منطلقة، وبينها فراغات كُتبت فيها عبارات إنجليزية قصيرة.",
+    "points": [
+      {
+        "title": "ملصق يتحوّل إلى تعليق عابر",
+        "text": "في صورة اللاتيه المثلج داخل السيارة، يُترك الملصق الأزرق الفاتح على الكوب بلا لون في الرسم، وتُكتب داخله عبارة «Iced Latte» بخط أزرق يدوي. حين يُكتب اسم المشروب باليد، يبدو كأن أحدهم دوّن ملاحظة عابرة على الرسم.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "حقيبة صفراء قديمة بلون أحمر زنجفري",
+        "text": "في صورة الحقيبة القديمة على رصيف المحطة، صار لونها الأصفر الداكن أحمر زنجفرياً، مع ظلال زرقاء داكنة. يشتدّ التهشير على جسم الحقيبة في أسفل اليمين، بينما لا تشغل مساحة الورق الكبيرة في أعلى اليسار سوى بضعة أسطر. الجمع بين مساحة مرسومة بكثافة ومساحة فارغة يمنع التهشير الخشن على الحقيبة من أن يبدو خانقاً.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "في الموجّه، تحدد عبارة «angular expressive figure line» طابع الخطوط: انعطافات ذات زوايا واضحة وآثار تصحيح ظاهرة. استخدم الأحمر لملء المساحات اللونية، والأزرق لرسم محيط الشكل والظلال.",
+    "trick_prompt": "رسم بالأقلام الملونة الحمراء والزرقاء على ورق قطني خشن، بخطوط زاوية وآثار تصحيح؛ الأحمر لملء المساحات اللونية، والأزرق لرسم محيط الشكل والظلال، مع فراغ واسع وقليل من الكتابة اليدوية.",
+    "when": "استخدم هذا الأسلوب مع الصور ذات الخلفيات المزدحمة والأشياء الصغيرة القريبة: لاتيه مثلج في سيارة، أو حقيبة قديمة، أو صورة شخص يحجب وجهه بكوب.",
+    "tagline": "يعيد رسم العنصر الأساسي في صورتك بقلمي تلوين خشبي، أحدهما أحمر والآخر أزرق، وخطوط تعبيرية ذات زوايا واضحة، في رسم يدوي صغير ومشحون بالحيوية.",
     "look": "يُختزل العنصر الرئيسي إلى رسم بالأقلام الملوّنة بالأحمر والأزرق فقط: خطوط بزوايا واتجاهات واضحة، تتخللها تظليلات متوازية وخطوط متراكبة وفرك وحلقات صغيرة متشابكة، مع خطوط خارجية غير مستقرة عمداً ومن دون تجسيم كامل بالظل والنور. يحمل الأحمر الثقل الأساسي وبعض المساحات اللونية، ويرسم الأزرق الحدود والظلال والبنية. يُرسم العنصر صغيراً، مزاحاً عن المركز أو مقتطعاً، وسط فراغ واسع، مع ظهور واضح لحبيبات الورق وأثر احتكاك القلم. تُضاف كلمات قليلة أو عبارة قصيرة بأي لغة.",
     "traits": [
-      "قلم أحمر وأزرق",
-      "خط تعبيري بزوايا",
-      "تظليل وخربشة",
-      "احتكاك الورق",
-      "عنصر صغير وفراغ كبير"
+      "قلمان للتلوين بالأحمر والأزرق",
+      "خطوط تعبيرية ذات زوايا",
+      "تهشير وفرك",
+      "ملمس احتكاك الورق",
+      "عنصر صغير ومساحة فارغة واسعة"
     ],
     "good": [
       "أشخاص أو حيوانات بوضعيات قوية: شخص يرقص، كلب يلتفت، شخص جالس القرفصاء على درج",

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 123｜Red–Blue Angular Pencil
+# XXD Panel 123｜Red-Blue Lines · Pencil Cross-Hatching · Poem on Rag Paper
 
 **Redraws your photo's subject in red and blue coloured pencil with angular, tense lines and lots of empty space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Coloured pencils rasp across textured paper, and two pencils, one red and one blue, carry the whole image. Dense hatching and slanted strokes cut across the page; a few short English phrases sit in the open space.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A sticker turns into a handwritten note"><br><strong>A sticker turns into a handwritten note</strong><br>In the car image with the iced latte, the pale-blue sticker on the cup loses its coloured background in the drawing, and “Iced Latte” is handwritten in blue inside the label. Turning the drink name into handwriting makes it feel like someone jotted a quick note right on the picture.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="An old ochre suitcase goes vermilion"><br><strong>An old ochre suitcase goes vermilion</strong><br>In the suitcase on the station platform image, the worn ochre case is painted vermilion, with deep-blue shadow planes. The hatching is dense on the lower-right of the case; the broad area of paper at upper left holds just a few lines of text. Leaving one side busy and the other open keeps all those rough strokes from feeling cramped.</td>
+  </tr>
+</table>
+
+**Steal this trick:** “Angular expressive figure line” sets the linework's character. Lines turn sharply, and the pencil marks show revisions. Use red for the colour patches, then blue for the contours and shadow planes.
+
+Copy this line:
+
+> Red-and-blue coloured-pencil drawing on rough-textured cotton paper, with angular lines and visible corrections; use red for colour patches and blue for contours and shadow planes, with generous whitespace and a little handwritten text.
+
+**When to use it:** Photos with a cluttered background and a small object in the foreground: an iced latte in a car, an old suitcase, or a portrait of someone holding a cup in front of their face.
+
+**Formerly:** Red–Blue Angular Pencil<br>**Keywords:** Red and blue pencil · Angular expressive line · Hatching and scribble · Paper friction · Small subject, big whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 123 prompt.
 
-- **What it looks like:** The subject is reduced to a coloured-pencil drawing in just red and blue: lines with clear corners and direction, mixed with hatching, overlapping strokes, rubbing and small scribbled loops, with outlines left a little unsteady and no full shaded volume. Red carries the main weight and a few colour blocks; blue handles outlines, shadows and structure. The subject is drawn small, off-centre or cropped, inside wide empty space, with paper grain and pencil friction clearly visible. Only a few words or a short phrase are added, in any language.
-- **Keywords:** Red and blue pencil · Angular expressive line · Hatching and scribble · Paper friction · Small subject, big whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

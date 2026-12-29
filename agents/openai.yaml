@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 123"
   short_description: "红蓝飞线·彩铅交叉排线·棉纸诗笺：用红蓝两色彩铅和带棱角的表现性线条，把照片画成留白很大的小插画"
-  default_prompt: "Use $xxd-panel-123 to turn my photo into Red–Blue Angular Pencil artwork."
+  default_prompt: "Use $xxd-panel-123 to turn my photo into Red-Blue Lines artwork."
